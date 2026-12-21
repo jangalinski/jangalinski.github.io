@@ -2,7 +2,7 @@
 kotlin-gradle-plugin = "2.5.0"
 compose-html = "1.13.0"
 compose-runtime = "1.11.4"
-kobweb = "0.25.1"
+kobweb = "0.26.0"
 
 [libraries]
 kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin-gradle-plugin" }
